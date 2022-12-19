@@ -1,1 +1,17 @@
-Welcome to the 42ence-front wiki!
+🔬Welcome to the 42ence-front wiki!🔬
+# 팀 소개!
+<table align=center>
+  <tr>
+    <td align=center>역할</td>
+    <td align=center>FRONTEND</td>
+    <td align=center>FRONTEND</td>
+    <td align=center>BACKEND</td>
+    <td align=center>BACKEND</td>
+  </tr>
+  <tr>
+    <td align=center></td>
+    <td align=center>양수빈</td>
+    <td align=center>임형우</td>
+    <td align=center>이상훈</td>
+    <td align=center>임원정</td>
+  <tr>
