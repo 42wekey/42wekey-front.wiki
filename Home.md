@@ -36,7 +36,7 @@
 pigma : https://www.figma.com/file/SfLhxCgYtCSgwX8tgXih76/Ultra42?node-id=0%3A1&t=R1yuYay4wSPXDTc5-0
 
 
-
+# 회의
   | 주제 설정 |  
 -- | -- | --
   | 사용자 그룹별 요구사항 분석 (인터뷰, 설문조사, 벤치마크) |  
