@@ -34,3 +34,19 @@
   </tr>
 
 pigma : https://www.figma.com/file/SfLhxCgYtCSgwX8tgXih76/Ultra42?node-id=0%3A1&t=R1yuYay4wSPXDTc5-0
+
+
+
+  | 주제 설정 |  
+-- | -- | --
+  | 사용자 그룹별 요구사항 분석 (인터뷰, 설문조사, 벤치마크) |  
+  | 사용자 그룹별 기능 설계 (기능 설계 문서) |  
+  | 시스템 구성 설계 | https://www.postman.com/
+  | 앱화면 설계 | https://www.figma.com/file/SfLhxCgYtCSgwX8tgXih76/Ultra42?node-id=0%3A1&t=v0MF8ms8uxXsAjyo-1
+  | DB 설계 |  
+  | 코딩 |  
+  | 테스트 |  
+  | 배포 |  
+
+
+
