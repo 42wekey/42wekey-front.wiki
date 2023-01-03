@@ -11,7 +11,7 @@
   <tr>
     <td align=center></td>
     <td align=center>
-        <a href="https://github.com/ppparkta"><img src="https://user-images.githubusercontent.com/86940801/210360766-16a66bd5-3c60-4cea-a86a-12e460e1e15f.png" width="1rem" height="1rem"/></a>
+        <a href="https://github.com/ppparkta"><img src="https://user-images.githubusercontent.com/86940801/210360766-16a66bd5-3c60-4cea-a86a-12e460e1e15f.png" width="70px" height="70px"/></a>
         <p>양수빈</p>
     </td>
     <td align=center>임형우</td>
