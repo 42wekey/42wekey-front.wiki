@@ -32,9 +32,7 @@
     <td align=center></td>
     <td align=center></td>
   </tr>
-
-pigma : https://www.figma.com/file/SfLhxCgYtCSgwX8tgXih76/Ultra42?node-id=0%3A1&t=R1yuYay4wSPXDTc5-0
-
+</table>
 
 # 회의
   | 주제 설정 |  
