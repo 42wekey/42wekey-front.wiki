@@ -11,18 +11,24 @@
   <tr>
     <td align=center></td>
     <td align=center>
-        <a href="https://github.com/ppparkta"><img src="https://user-images.githubusercontent.com/86940801/210360766-16a66bd5-3c60-4cea-a86a-12e460e1e15f.png" width="70px" height="70px"/></a>  
+        <a href="https://github.com/ppparkta"><img src="https://user-images.githubusercontent.com/86940801/210360766-16a66bd5-3c60-4cea-a86a-12e460e1e15f.png" width="100px" height="100px"/></a>  
     </td>
-    <td align=center>임형우</td>
-    <td align=center>이상훈</td>
-    <td align=center>임원정</td>
+    <td align=center>
+        <a href="https://github.com/HyeongwooIM"><img src="https://user-images.githubusercontent.com/86940801/210361460-66996b60-b12e-4dce-8672-b4c95a7e8d4f.png" width="100px" height="100px"/></a>  
+    </td>
+    <td align=center>
+        <a href="https://github.com/LWJ0513"><img src="https://user-images.githubusercontent.com/86940801/210361660-35f40c4d-f741-4d76-9451-bde2fc69ced0.png" width="100px" height="100px"/></a>  
+    </td>
+    <td align=center>
+        <a href="https://github.com/hleesa"><img src="https://user-images.githubusercontent.com/86940801/210361585-4b2e3181-6377-48c4-9ab2-734c98defb41.png" width="100px" height="100px"/></a>  
+    </td>
   </tr>
   <tr>
     <td align=center></td>
     <td align=center>양수빈</td>
-    <td align=center></td>
-    <td align=center></td>
-    <td align=center></td>
+    <td align=center>임형우</td>
+    <td align=center>임원정</td>
+    <td align=center>이상훈</td>
   </tr>
   <tr>
     <td align=center></td>
