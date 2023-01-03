@@ -10,7 +10,10 @@
   </tr>
   <tr>
     <td align=center></td>
-    <td align=center>양수빈</td>
+    <td align=center>
+        양수빈
+        <a href="https://github.com/ppparkta"><img src="https://user-images.githubusercontent.com/86940801/210360766-16a66bd5-3c60-4cea-a86a-12e460e1e15f.png"/></a>
+    </td>
     <td align=center>임형우</td>
     <td align=center>이상훈</td>
     <td align=center>임원정</td>
