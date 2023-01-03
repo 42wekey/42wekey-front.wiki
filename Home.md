@@ -14,6 +14,7 @@
     <td align=center>임형우</td>
     <td align=center>이상훈</td>
     <td align=center>임원정</td>
+  </tr>
   <tr>
     <td align=center></td>
     <td align=center></td>
