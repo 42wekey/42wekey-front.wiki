@@ -11,8 +11,8 @@
   <tr>
     <td align=center></td>
     <td align=center>
-        양수빈
-        <a href="https://github.com/ppparkta"><img src="https://user-images.githubusercontent.com/86940801/210360766-16a66bd5-3c60-4cea-a86a-12e460e1e15f.png"/></a>
+        <a href="https://github.com/ppparkta"><img src="https://user-images.githubusercontent.com/86940801/210360766-16a66bd5-3c60-4cea-a86a-12e460e1e15f.png" width="250px" height="250px"/></a>
+        <p>양수빈</p>
     </td>
     <td align=center>임형우</td>
     <td align=center>이상훈</td>
